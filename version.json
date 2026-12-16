@@ -1,18 +1,18 @@
 {
- "version": "0.9.0",
+ "version": "0.9.1",
  "date": "2026-12-16",
  "notes": {
   "fr": [
-   "Un début de campagne beaucoup plus doux : 30 nouveaux niveaux faciles sont glissés parmi les premiers, et la difficulté monte petit à petit. Tes étoiles sont conservées ; les nouveaux niveaux apparaissent avant ton niveau actuel, à jouer quand tu veux.",
-   "Tutoriel plus long et plus clair : le point blanc au centre du tampon est expliqué, et tu essaies trois tampons (la croix, le T et le L) en six petites étapes.",
-   "Ton premier pli scellé s'accompagne d'une explication : ce qu'est un pli, les sortes d'objets pour changer l'apparence du jeu et les raretés.",
-   "Ma collection : chaque onglet s'explique au premier passage, avec des exemples. Le bouton « ? » permet de revoir l'explication quand tu veux."
+   "Campagne : la liste des niveaux défile bien au doigt, même quand le geste commence sur un niveau.",
+   "L'accueil ne signale plus d'objets « à découvrir » déjà vus à l'ouverture de leur pli : l'alerte ne reste que s'il y a un pli à ouvrir.",
+   "Un pli gagné pendant une partie s'ouvre tout seul sur l'écran de score : ils ne s'accumulent plus.",
+   "Les plis de campagne arrivent toutes les 15 étoiles (au lieu de 6). Les plis déjà reçus sont gardés."
   ],
   "en": [
-   "A much gentler start to the campaign: 30 new easy levels are slipped in among the first ones, and the difficulty rises little by little. Your stars are kept; the new levels appear before your current level, to play whenever you like.",
-   "Longer, clearer tutorial: the white dot at the center of the stamp is explained, and you try three stamps (the cross, the T and the L) in six short steps.",
-   "Your first sealed letter comes with an explanation: what a letter is, the kinds of items that change how the game looks, and rarities.",
-   "My collection: each tab explains itself on your first visit, with examples. The \"?\" button shows the explanation again whenever you like."
+   "Campaign: the level list scrolls smoothly with your finger, even when the swipe starts on a level.",
+   "The home screen no longer flags items \"to discover\" that you already saw when opening their letter: the alert only stays while a letter is waiting to be opened.",
+   "A letter won during a game now opens by itself on the score screen: they no longer pile up.",
+   "Campaign letters now arrive every 15 stars (instead of 6). Letters already received are kept."
   ]
  }
 }
