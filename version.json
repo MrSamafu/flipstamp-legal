@@ -1,12 +1,18 @@
 {
- "version": "0.8.0",
+ "version": "0.9.0",
  "date": "2026-12-16",
  "notes": {
   "fr": [
-   "Noter le jeu : après une partie réussie à 3 étoiles en campagne, et seulement pour les joueurs réguliers, le jeu propose une fois de laisser un avis sur le Play Store, sans quitter le jeu. Un bouton « Noter Flipstamp » est aussi dans les Réglages."
+   "Un début de campagne beaucoup plus doux : 30 nouveaux niveaux faciles sont glissés parmi les premiers, et la difficulté monte petit à petit. Tes étoiles sont conservées ; les nouveaux niveaux apparaissent avant ton niveau actuel, à jouer quand tu veux.",
+   "Tutoriel plus long et plus clair : le point blanc au centre du tampon est expliqué, et tu essaies trois tampons (la croix, le T et le L) en six petites étapes.",
+   "Ton premier pli scellé s'accompagne d'une explication : ce qu'est un pli, les sortes d'objets pour changer l'apparence du jeu et les raretés.",
+   "Ma collection : chaque onglet s'explique au premier passage, avec des exemples. Le bouton « ? » permet de revoir l'explication quand tu veux."
   ],
   "en": [
-   "Rate the game: after a 3-star campaign win, and only for regular players, the game offers once to leave a review on the Play Store, without leaving the game. A \"Rate Flipstamp\" button is also in Settings."
+   "A much gentler start to the campaign: 30 new easy levels are slipped in among the first ones, and the difficulty rises little by little. Your stars are kept; the new levels appear before your current level, to play whenever you like.",
+   "Longer, clearer tutorial: the white dot at the center of the stamp is explained, and you try three stamps (the cross, the T and the L) in six short steps.",
+   "Your first sealed letter comes with an explanation: what a letter is, the kinds of items that change how the game looks, and rarities.",
+   "My collection: each tab explains itself on your first visit, with examples. The \"?\" button shows the explanation again whenever you like."
   ]
  }
 }
