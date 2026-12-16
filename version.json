@@ -1,12 +1,12 @@
 {
- "version": "0.7.0",
+ "version": "0.8.0",
  "date": "2026-12-16",
  "notes": {
   "fr": [
-   "Quand une nouvelle version du jeu sort, l'accueil te prévient au lancement, avec ses nouveautés, et t'emmène sur le Play Store si tu veux la télécharger. Sans connexion, rien ne change."
+   "Noter le jeu : après une partie réussie à 3 étoiles en campagne, et seulement pour les joueurs réguliers, le jeu propose une fois de laisser un avis sur le Play Store, sans quitter le jeu. Un bouton « Noter Flipstamp » est aussi dans les Réglages."
   ],
   "en": [
-   "When a new version of the game is out, the home screen tells you at launch, with what's new, and takes you to the Play Store if you want to download it. Without a connection, nothing changes."
+   "Rate the game: after a 3-star campaign win, and only for regular players, the game offers once to leave a review on the Play Store, without leaving the game. A \"Rate Flipstamp\" button is also in Settings."
   ]
  }
 }
