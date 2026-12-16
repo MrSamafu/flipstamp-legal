@@ -1,0 +1,12 @@
+{
+ "version": "0.7.0",
+ "date": "2026-12-16",
+ "notes": {
+  "fr": [
+   "Quand une nouvelle version du jeu sort, l'accueil te prévient au lancement, avec ses nouveautés, et t'emmène sur le Play Store si tu veux la télécharger. Sans connexion, rien ne change."
+  ],
+  "en": [
+   "When a new version of the game is out, the home screen tells you at launch, with what's new, and takes you to the Play Store if you want to download it. Without a connection, nothing changes."
+  ]
+ }
+}
