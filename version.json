@@ -1,16 +1,14 @@
 {
- "version": "0.9.2",
+ "version": "0.9.3",
  "date": "2026-12-16",
  "notes": {
   "fr": [
-   "Campagne : un ✓ à côté du numéro du niveau quand tu l'as déjà réussi en 3 étoiles.",
-   "Fin de niveau : en plus du niveau suivant, le jeu te propose le prochain niveau qui n'a pas encore ses 3 étoiles.",
-   "Le bouton retour pendant une partie de campagne ramène au choix des niveaux (et non plus à l'accueil)."
+   "Plis de campagne : si tu avais déjà joué avant le passage à un pli toutes les 15 étoiles, les plis ne revenaient plus avant longtemps. Ton compteur est remis au nouveau barème : le prochain pli arrive au prochain palier de 15 étoiles. Tes objets restent acquis.",
+   "Toucher une notification du défi ouvre bien le jeu (il restait parfois sur un écran noir)."
   ],
   "en": [
-   "Campaign: a ✓ next to the level number when you have already solved it with 3 stars.",
-   "End of a level: besides the next level, the game offers the next level that doesn't have its 3 stars yet.",
-   "The back button during a campaign game takes you to the level list (no longer to the home screen)."
+   "Campaign letters: if you had played before the switch to one letter every 15 stars, letters stopped coming for a long time. Your counter now follows the new rule: the next letter arrives at the next 15-star step. Your items stay yours.",
+   "Tapping a challenge notification now opens the game properly (it sometimes stayed on a black screen)."
   ]
  }
 }
