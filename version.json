@@ -1,18 +1,16 @@
 {
- "version": "0.9.1",
+ "version": "0.9.2",
  "date": "2026-12-16",
  "notes": {
   "fr": [
-   "Campagne : la liste des niveaux défile bien au doigt, même quand le geste commence sur un niveau.",
-   "L'accueil ne signale plus d'objets « à découvrir » déjà vus à l'ouverture de leur pli : l'alerte ne reste que s'il y a un pli à ouvrir.",
-   "Un pli gagné pendant une partie s'ouvre tout seul sur l'écran de score : ils ne s'accumulent plus.",
-   "Les plis de campagne arrivent toutes les 15 étoiles (au lieu de 6). Les plis déjà reçus sont gardés."
+   "Campagne : un ✓ à côté du numéro du niveau quand tu l'as déjà réussi en 3 étoiles.",
+   "Fin de niveau : en plus du niveau suivant, le jeu te propose le prochain niveau qui n'a pas encore ses 3 étoiles.",
+   "Le bouton retour pendant une partie de campagne ramène au choix des niveaux (et non plus à l'accueil)."
   ],
   "en": [
-   "Campaign: the level list scrolls smoothly with your finger, even when the swipe starts on a level.",
-   "The home screen no longer flags items \"to discover\" that you already saw when opening their letter: the alert only stays while a letter is waiting to be opened.",
-   "A letter won during a game now opens by itself on the score screen: they no longer pile up.",
-   "Campaign letters now arrive every 15 stars (instead of 6). Letters already received are kept."
+   "Campaign: a ✓ next to the level number when you have already solved it with 3 stars.",
+   "End of a level: besides the next level, the game offers the next level that doesn't have its 3 stars yet.",
+   "The back button during a campaign game takes you to the level list (no longer to the home screen)."
   ]
  }
 }
