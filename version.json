@@ -1,18 +1,22 @@
 {
- "version": "0.16.0",
+ "version": "0.17.0",
  "date": "2026-12-22",
  "notes": {
   "fr": [
-   "Grande mise à jour : la campagne devient une carte à traverser, avec des dessins à réparer, et toutes les récompenses sont redessinées (fonds, papiers, encres, cadres, badges et animations de victoire).",
-   "Un petit tuto illustré la première fois que tu découvres quelque chose : la carte, les dessins à réparer, l'album, un nouveau tampon, le défi du jour, le rattrapage, la survie, le mode libre et les carnets.",
-   "« Revoir les tutos », dans les réglages, garde tous ceux que tu as déjà vus.",
-   "Les réglages défilent quand ils ne tiennent pas tous à l'écran."
+   "Trois nouvelles façons de jouer dans la campagne : les cases collées qui ne se retournent jamais, les bords enroulés que ton tampon traverse, et les niveaux à deux tampons.",
+   "511 nouveaux niveaux, mêlés aux anciens dans toutes les étapes. Chaque règle est expliquée par un petit tuto animé dès la première étape.",
+   "Mode libre : ajoute une, deux ou trois de ces règles pour t'entraîner.",
+   "Le mode libre s'ouvre à partir de 50 étoiles de campagne.",
+   "Il faut un peu plus d'étoiles pour entrer dans un nouveau monde, puisqu'il y en a plus à gagner. Tes étoiles et les mondes déjà ouverts sont conservés.",
+   "« Rejouer » en mode libre redonne bien le même puzzle."
   ],
   "en": [
-   "Big update: the campaign becomes a map to travel across, with pictures to repair, and every reward is redrawn (backgrounds, papers, inks, frames, badges and victory animations).",
-   "A short illustrated tutorial the first time you discover something: the map, the pictures to repair, the album, a new stamp, the daily challenge, catching up, survival, free mode and the journals.",
-   "\"Review the tutorials\", in the settings, keeps every one you have already seen.",
-   "The settings scroll when they do not all fit on the screen."
+   "Three new ways to play in the campaign: taped cells that never flip, wrap-around edges your stamp goes through, and levels with two stamps.",
+   "511 new levels, mixed with the old ones in every stage. Each rule is explained by a short animated tutorial from the very first stage.",
+   "Free mode: add one, two or three of these rules to practise.",
+   "Free mode opens at 50 campaign stars.",
+   "Entering a new world takes a few more stars, since there are more to win. Your stars and the worlds you had already opened are kept.",
+   "\"Replay\" in free mode now gives you the same puzzle again."
   ]
  }
 }
