@@ -1,14 +1,18 @@
 {
- "version": "0.9.3",
- "date": "2026-12-16",
+ "version": "0.16.0",
+ "date": "2026-12-22",
  "notes": {
   "fr": [
-   "Plis de campagne : si tu avais déjà joué avant le passage à un pli toutes les 15 étoiles, les plis ne revenaient plus avant longtemps. Ton compteur est remis au nouveau barème : le prochain pli arrive au prochain palier de 15 étoiles. Tes objets restent acquis.",
-   "Toucher une notification du défi ouvre bien le jeu (il restait parfois sur un écran noir)."
+   "Grande mise à jour : la campagne devient une carte à traverser, avec des dessins à réparer, et toutes les récompenses sont redessinées (fonds, papiers, encres, cadres, badges et animations de victoire).",
+   "Un petit tuto illustré la première fois que tu découvres quelque chose : la carte, les dessins à réparer, l'album, un nouveau tampon, le défi du jour, le rattrapage, la survie, le mode libre et les carnets.",
+   "« Revoir les tutos », dans les réglages, garde tous ceux que tu as déjà vus.",
+   "Les réglages défilent quand ils ne tiennent pas tous à l'écran."
   ],
   "en": [
-   "Campaign letters: if you had played before the switch to one letter every 15 stars, letters stopped coming for a long time. Your counter now follows the new rule: the next letter arrives at the next 15-star step. Your items stay yours.",
-   "Tapping a challenge notification now opens the game properly (it sometimes stayed on a black screen)."
+   "Big update: the campaign becomes a map to travel across, with pictures to repair, and every reward is redrawn (backgrounds, papers, inks, frames, badges and victory animations).",
+   "A short illustrated tutorial the first time you discover something: the map, the pictures to repair, the album, a new stamp, the daily challenge, catching up, survival, free mode and the journals.",
+   "\"Review the tutorials\", in the settings, keeps every one you have already seen.",
+   "The settings scroll when they do not all fit on the screen."
   ]
  }
 }
