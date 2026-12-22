@@ -1,24 +1,20 @@
 {
- "version": "0.20.0",
+ "version": "0.23.0",
  "date": "2026-12-22",
  "notes": {
   "fr": [
-   "Grande mise à jour : une boutique où dépenser les timbres gagnés en jouant, des bonus, des défis à envoyer à tes amis et un menu « Modes » avec cinq nouvelles façons de jouer.",
-   "Le menu « Modes » réunit 8 façons de jouer, qui s'ouvrent une à une avec tes étoiles de campagne.",
-   "Cinq nouveaux modes : Grille aléatoire (100 ★), Coups comptés (250 ★), Mémoire (475 ★), Tampon mystère (625 ★) et Grande fresque (800 ★).",
-   "Chaque mode rapporte des timbres selon ta performance, avec son propre maximum par jour.",
-   "40 nouveaux objets à collectionner, 5 par mode : ils ne se gagnent qu'en jouant à ce mode.",
-   "Le mode libre et les deux survies rejoignent ce menu. La survie s'ouvre à 175 ★ et la survie chrono à 350 ★, mais reste ouverte si tu y avais déjà joué.",
-   "En survie, tu gagnes un timbre tous les 2 puzzles réussis."
+   "Les tâches arrivent : trois par jour, par semaine et par mois, 12 tâches au long cours et 18 exploits. Elles donnent des timbres, des plis et 16 objets introuvables ailleurs.",
+   "Les tâches au long cours ont six étoiles dorées : à chaque étoile, le but grandit et la récompense aussi.",
+   "Un cadre entoure ton nom et devient plus beau avec tes tâches : sept cadres, les trois derniers animés. Tes amis le voient aussi.",
+   "Ce que tu as déjà joué compte.",
+   "Sur un petit écran, l'accueil défile quand tous les boutons sont affichés."
   ],
   "en": [
-   "Big update: a shop to spend the postage stamps you earn by playing, boosts, challenges to send to your friends and a \"Modes\" menu with five new ways to play.",
-   "The \"Modes\" menu gathers 8 ways to play, which open one by one with your campaign stars.",
-   "Five new modes: Random grid (100 ★), Counted moves (250 ★), Memory (475 ★), Mystery stamp (625 ★) and Big mural (800 ★).",
-   "Each mode earns postage stamps based on how well you play, with its own daily maximum.",
-   "40 new items to collect, 5 per mode: you can only earn them by playing that mode.",
-   "Free mode and both survivals move into this menu. Survival opens at 175 ★ and timed survival at 350 ★, but stays open if you had already played it.",
-   "In survival, you earn one postage stamp for every 2 puzzles solved."
+   "Tasks are here: three a day, a week and a month, 12 long-term tasks and 18 feats. They give postage stamps, letters and 16 items found nowhere else.",
+   "Long-term tasks have six golden stars: with each star the goal grows, and so does the reward.",
+   "A frame surrounds your name and gets finer with your tasks: seven frames, the last three animated. Your friends see it too.",
+   "Everything you have already played counts.",
+   "On a small screen, the home screen scrolls when every button is shown."
   ]
  }
 }
